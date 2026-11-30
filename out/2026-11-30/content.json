@@ -1,0 +1,56 @@
+{
+  "date": "2026-11-30",
+  "post": {
+    "enabled": true,
+    "headline": "Issue'lara *durum* geldi: Todo'dan Done'a",
+    "subline": "GitHub, issue durumlarını ve depo panolarını herkese açık önizlemeye aldı.",
+    "slides": [
+      {
+        "title": "Issue'lara *durum* geldi: Todo'dan Done'a",
+        "body": "GitHub, 23 Kasım 2026'da issue statüleri ve depo panolarını herkese açık önizlemeye aldı."
+      },
+      {
+        "title": "Ne oldu?",
+        "body": "Yedi durum var: Backlog, Todo, In progress, In review, Done, Not planned ve Duplicate. Depo içindeki kayıtlı görünümler artık pano düzeniyle açılabiliyor; issue'ları sürükleyip bırakarak durumunu değiştirebilirsiniz."
+      },
+      {
+        "title": "Neden önemli?",
+        "body": "Durum, süreçle birlikte kendiliğinden güncellenir. Taslak bir pull request bağlanınca issue 'In progress', incelemeye açılınca 'In review' olur. Durumlar API üzerinden de okunup ayarlanabiliyor."
+      }
+    ],
+    "caption": "GitHub, issue'lar için yedi durumlu bir statü yapısı ve depo içinde pano görünümü getirdi; şimdilik herkese açık önizlemede. Pull request'e göre durumun otomatik değişmesi, işin nerede olduğunu sormadan görmeyi kolaylaştırıyor. Küçük bir ekipseniz bile iş takibini kodun yanına almak değerlendirmeye değer.\nKaynak: GitHub Changelog",
+    "hashtags": [
+      "#arkesoft",
+      "#yazılım",
+      "#webtasarım",
+      "#github",
+      "#yazılımgeliştirme",
+      "#geliştirici",
+      "#projeyönetimi",
+      "#teknoloji"
+    ],
+    "source": "GitHub Changelog",
+    "source_url": "https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview",
+    "files": [
+      "post_1.png",
+      "post_2.png",
+      "post_3.png"
+    ]
+  },
+  "reel": {
+    "enabled": false,
+    "kind": "none",
+    "scenes": [],
+    "caption": "",
+    "hashtags": [
+      "#arkesoft",
+      "#yazılım",
+      "#webtasarım"
+    ],
+    "source": "",
+    "source_url": ""
+  },
+  "history_note": "GitHub'ın 23 Kasım 2026'da herkese açık önizlemeye aldığı issue statüleri ve depo panoları haberini foto post olarak paylaştım (iş takibini kodla aynı akışta tutma mesajı); reel yok.",
+  "publish": true,
+  "published": {}
+}

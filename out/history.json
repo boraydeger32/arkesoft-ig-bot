@@ -214,5 +214,13 @@
     "reel_kind": "promo",
     "reel_hook": "Müşteriniz cebinde… / ama _siz_ *orada yoksunuz.*",
     "note": "Promo reel: Mobil Uygulama hizmeti; müşterinin telefonda olup işletmenin orada olmaması sorunu ve tek uygulamada toplama yaklaşımı; foto post yok."
+  },
+  {
+    "date": "2026-11-30",
+    "post_headline": "Issue'lara *durum* geldi: Todo'dan Done'a",
+    "post_source": "https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview",
+    "reel_kind": "none",
+    "reel_hook": "",
+    "note": "GitHub'ın 23 Kasım 2026'da herkese açık önizlemeye aldığı issue statüleri ve depo panoları haberini foto post olarak paylaştım (iş takibini kodla aynı akışta tutma mesajı); reel yok."
   }
 ]
