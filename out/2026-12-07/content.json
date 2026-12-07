@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-07",
+  "post": {
+    "enabled": true,
+    "headline": "Riskli paket, *merge* öncesi yakalanıyor",
+    "subline": "Copilot code review artık bağımlılık güvenlik açığı ve lisans uyumu da tarıyor.",
+    "slides": [
+      {
+        "title": "Riskli paket, *merge* öncesi yakalanıyor",
+        "body": "GitHub, Copilot code review'a iki yeni tarama ekledi: bağımlılık güvenlik açığı ve lisans uyumu. Şimdilik herkese açık önizlemede."
+      },
+      {
+        "title": "Ne oldu?",
+        "body": "Bir pull request paket eklediğinde ya da güncellediğinde Copilot, paketi GitHub Advisory Database'deki kayıtlarla karşılaştırıyor. Yorumda açığın şiddeti ve varsa ilk yamalı sürüm yazıyor. Lisans taraması da paketin lisansını izin verilen açık kaynak lisansları listesiyle kıyaslıyor."
+      },
+      {
+        "title": "Bilmeniz gerekenler",
+        "body": "İki tarama da varsayılan olarak kapalı. Organizasyon veya depo ayarlarından, Copilot > Code review altından açılıyor. Düşük şiddetli kayıtlar raporlanmıyor ve lisans taraması kurumunuzun kendi lisans politikasını kullanmıyor."
+      }
+    ],
+    "caption": "GitHub, Copilot code review'a bağımlılık güvenlik açığı ve lisans uyumu taramalarını ekledi. Bir pull request paket eklediğinde ya da güncellediğinde, sorun daha merge edilmeden yorum olarak görünüyor. Özellik herkese açık önizlemede ve varsayılan olarak kapalı. Biz de projelerimizde bağımlılıkları kodla aynı özenle ele alıyoruz.\nKaynak: GitHub Changelog",
+    "hashtags": [
+      "#arkesoft",
+      "#yazılım",
+      "#webtasarım",
+      "#github",
+      "#copilot",
+      "#güvenlik",
+      "#yazılımgeliştirme",
+      "#opensource"
+    ],
+    "source": "GitHub Changelog",
+    "source_url": "https://github.blog/changelog/2026-12-03-copilot-code-review-dependency-scans",
+    "files": [
+      "post_1.png",
+      "post_2.png",
+      "post_3.png"
+    ]
+  },
+  "reel": {
+    "enabled": false,
+    "kind": "none",
+    "scenes": [],
+    "caption": "",
+    "hashtags": [
+      "#arkesoft",
+      "#yazılım",
+      "#webtasarım"
+    ],
+    "source": "",
+    "source_url": ""
+  },
+  "history_note": "GitHub'ın 3 Aralık 2026'da herkese açık önizlemeye aldığı Copilot code review bağımlılık güvenlik açığı ve lisans uyumu taramaları haberini foto post olarak paylaştım (riski merge öncesi yakalama mesajı); reel yok.",
+  "publish": true,
+  "published": {}
+}
