@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-13",
+  "post": {
+    "enabled": true,
+    "headline": "Issue'ya artık *plan* da eklenebiliyor",
+    "subline": "GitHub, issue artifacts özelliğini 10 Aralık 2026'da genel kullanıma açtı.",
+    "slides": [
+      {
+        "title": "Ne oldu?",
+        "body": "GitHub, issue'lara plan, araştırma, bağlantı ve görselleştirme gibi çıktıları doğrudan eklemeyi sağlayan issue artifacts özelliğini genel kullanıma açtı. GitHub.com'da issue'yu açıp Add artifact'e tıklamak yeterli."
+      },
+      {
+        "title": "Neden önemli?",
+        "body": "Yapay zekâ ajanları ve ekip arkadaşları işe başlarken bağlamı tek yerde buluyor. İş değiştikçe de kalıcı bir kayıt kalıyor. Copilot uygulamasında HTML taslaklar da eklenebiliyor, Slack konuşması da issue'ya bağlanabiliyor."
+      },
+      {
+        "title": "Bize ne söylüyor?",
+        "body": "İyi iş, iyi bağlamla başlar. Karar, plan ve notlar dağınık mesajlarda kalınca ekipler aynı işi iki kez yapar. Biz de projelerde bilgiyi işin yanında tutmayı önemsiyoruz."
+      }
+    ],
+    "caption": "Karar bir yerde, plan başka yerde, not üçüncü bir yerde. GitHub'ın genel kullanıma açtığı issue artifacts özelliği, planları ve araştırmaları doğrudan issue'ya ekleyerek bağlamı işin yanında tutuyor. Küçük bir değişiklik gibi görünse de ekiplerin ve yapay zekâ ajanlarının aynı bilgiden ilerlemesini kolaylaştırıyor.\nKaynak: GitHub Changelog",
+    "hashtags": [
+      "#arkesoft",
+      "#yazılım",
+      "#webtasarım",
+      "#github",
+      "#yapayzeka",
+      "#yazılımgeliştirme",
+      "#ekipçalışması",
+      "#kobi"
+    ],
+    "source": "GitHub Changelog",
+    "source_url": "https://github.blog/changelog/2026-12-10-issue-artifacts-ga/",
+    "files": [
+      "post_1.png",
+      "post_2.png",
+      "post_3.png"
+    ]
+  },
+  "reel": {
+    "enabled": false,
+    "kind": "none",
+    "scenes": [],
+    "caption": "",
+    "hashtags": [
+      "#arkesoft",
+      "#yazılım",
+      "#webtasarım"
+    ],
+    "source": "",
+    "source_url": ""
+  },
+  "history_note": "GitHub'ın 10 Aralık 2026'da genel kullanıma açtığı issue artifacts (plan, araştırma ve bağlamı issue'ya ekleme) haberini foto post olarak paylaştım (bilgiyi işin yanında tutma mesajı); reel yok.",
+  "publish": true,
+  "published": {}
+}

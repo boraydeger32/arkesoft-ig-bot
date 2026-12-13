@@ -230,5 +230,13 @@
     "reel_kind": "none",
     "reel_hook": "",
     "note": "GitHub'ın 3 Aralık 2026'da herkese açık önizlemeye aldığı Copilot code review bağımlılık güvenlik açığı ve lisans uyumu taramaları haberini foto post olarak paylaştım (riski merge öncesi yakalama mesajı); reel yok."
+  },
+  {
+    "date": "2026-12-13",
+    "post_headline": "Issue'ya artık *plan* da eklenebiliyor",
+    "post_source": "https://github.blog/changelog/2026-12-10-issue-artifacts-ga/",
+    "reel_kind": "none",
+    "reel_hook": "",
+    "note": "GitHub'ın 10 Aralık 2026'da genel kullanıma açtığı issue artifacts (plan, araştırma ve bağlamı issue'ya ekleme) haberini foto post olarak paylaştım (bilgiyi işin yanında tutma mesajı); reel yok."
   }
 ]
