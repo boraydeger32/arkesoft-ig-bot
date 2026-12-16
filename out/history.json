@@ -238,5 +238,13 @@
     "reel_kind": "none",
     "reel_hook": "",
     "note": "GitHub'ın 10 Aralık 2026'da genel kullanıma açtığı issue artifacts (plan, araştırma ve bağlamı issue'ya ekleme) haberini foto post olarak paylaştım (bilgiyi işin yanında tutma mesajı); reel yok."
+  },
+  {
+    "date": "2026-12-16",
+    "post_headline": "Copilot *faturası* organizasyona geçiyor",
+    "post_source": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
+    "reel_kind": "none",
+    "reel_hook": "",
+    "note": "GitHub'ın 25 Kasım 2026'da duyurduğu, Copilot code review faturalamasının tercih yapılmamışsa 30 Aralık 2026'dan itibaren organizasyona varsayılan olarak geçmesi haberini foto post olarak paylaştım (araç harcamasını kontrol etme mesajı); reel yok."
   }
 ]

@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-16",
+  "post": {
+    "enabled": true,
+    "headline": "Copilot *faturası* organizasyona geçiyor",
+    "subline": "Code review ücretleri 30 Aralık'tan itibaren varsayılan olarak organizasyona yazılacak.",
+    "slides": [
+      {
+        "title": "Copilot faturası organizasyona geçiyor",
+        "body": "Kod incelemesi (code review) için faturalama tercihi yapılmamışsa, lisanslı üyelerin incelemeleri 30 Aralık 2026'dan itibaren organizasyona faturalanacak."
+      },
+      {
+        "title": "Neden önemli?",
+        "body": "Tercih yoksa varsayılan değişiyor. Organizasyon faturalaması, ücretli yapay zekâ kredisi kullanımı gerektiriyor ve harcamayı artırabilir."
+      },
+      {
+        "title": "Bize ne söylüyor?",
+        "body": "Yazılım ekibi kullanıyorsanız ayarı bu ay kontrol edin. Yönetici, tercihi 'Üye' olarak seçerek mevcut düzeni koruyabilir. Küçük bir ayar, sürpriz faturayı önler."
+      }
+    ],
+    "caption": "GitHub, Copilot code review için faturalama tercihi yapılmamış organizasyonlarda ücretlerin 30 Aralık 2026'dan itibaren organizasyona yazılacağını duyurdu. Ekip araçlarında bütçe kontrolü de iş süreçlerinin parçası. Ayarlarınızı yıl bitmeden gözden geçirin.\nKaynak: GitHub Changelog",
+    "hashtags": [
+      "#arkesoft",
+      "#yazılım",
+      "#webtasarım",
+      "#github",
+      "#copilot",
+      "#yazılımgeliştirme",
+      "#yapayzeka",
+      "#kobi"
+    ],
+    "source": "GitHub Changelog",
+    "source_url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
+    "files": [
+      "post_1.png",
+      "post_2.png",
+      "post_3.png"
+    ]
+  },
+  "reel": {
+    "enabled": false,
+    "kind": "none",
+    "scenes": [],
+    "caption": "",
+    "hashtags": [
+      "#arkesoft",
+      "#yazılım",
+      "#webtasarım"
+    ],
+    "source": "",
+    "source_url": ""
+  },
+  "history_note": "GitHub'ın 25 Kasım 2026'da duyurduğu, Copilot code review faturalamasının tercih yapılmamışsa 30 Aralık 2026'dan itibaren organizasyona varsayılan olarak geçmesi haberini foto post olarak paylaştım (araç harcamasını kontrol etme mesajı); reel yok.",
+  "publish": true,
+  "published": {}
+}
