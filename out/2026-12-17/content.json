@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-17",
+  "post": {
+    "enabled": false,
+    "headline": "",
+    "subline": "",
+    "slides": [],
+    "caption": "",
+    "hashtags": [
+      "#arkesoft",
+      "#yazılım",
+      "#webtasarım"
+    ],
+    "source": "",
+    "source_url": ""
+  },
+  "reel": {
+    "enabled": true,
+    "kind": "news",
+    "scenes": [
+      {
+        "type": "title",
+        "mood": "calm",
+        "lines": [
+          "Kod yazan yapay zekâ",
+          "artık _her yerde._"
+        ],
+        "voice": "Kod yazan yapay zekâ... artık *her yerde*.",
+        "tone": "confident",
+        "seconds": 5
+      },
+      {
+        "type": "headline",
+        "cap": "GÜNDEM",
+        "title": "GPT-6.3 Astra, Copilot'ta genel kullanımda",
+        "lines": [
+          "GitHub, OpenAI'ın yeni modelini 11 Aralık 2026'da Copilot'a getirdi."
+        ],
+        "source": "GitHub Changelog",
+        "voice": "GitHub, yeni *GPT altı nokta üç Astra* modelini Copilot'a getirdi. Seçim, model menüsünden.",
+        "tone": "excited",
+        "seconds": 7
+      },
+      {
+        "type": "list",
+        "title": "Kısaca ne değişti?",
+        "items": [
+          {
+            "a": "Ne oldu",
+            "b": "Uzun, ajan tarzı kodlama işleri için model"
+          },
+          {
+            "a": "Neden önemli",
+            "b": "Terminalde daha az adım ve token"
+          },
+          {
+            "a": "Size etkisi",
+            "b": "Yönetici model politikasını kontrol etmeli"
+          }
+        ],
+        "voice": "Model uzun işler ve terminal için tasarlanmış. Erken testlerde daha az adım harcıyor. Erişimi *yönetici* belirliyor.",
+        "tone": "calm",
+        "seconds": 8
+      },
+      {
+        "type": "orb",
+        "lines": [
+          "Araç değişir.",
+          "_Sistem_ *kalır.*"
+        ],
+        "voice": "Araçlar hızla değişiyor. Peki sizin işiniz? ... Ekibinize ve sisteminize *uyan* aracı seçmek gerekiyor.",
+        "tone": "warm",
+        "seconds": 6
+      },
+      {
+        "type": "outro",
+        "title": "Strateji, tasarım ve teknoloji. Aynı takımda.",
+        "cap": "Projenizi konuşalım · arkesoft.com",
+        "voice": "Arkesoft. // Projenizi *konuşalım*.",
+        "tone": "confident",
+        "seconds": 4
+      }
+    ],
+    "caption": "GitHub, GPT-6.3 Astra modelini 11 Aralık 2026'da Copilot'ta genel kullanıma açtı. Model; uzun süren ajan tarzı kodlama ve terminal işleri için tasarlandı. GitHub'ın aktardığına göre erken testlerde terminal görevlerinde GPT-6.2 Astra'ya denk ya da daha iyi sonuç verirken daha az token ve adım kullandı. Erişim kademeli açılıyor; Business ve Enterprise yöneticileri model politikasından kontrol edebiliyor.\nKaynak: GitHub Changelog",
+    "hashtags": [
+      "#arkesoft",
+      "#yazılım",
+      "#webtasarım",
+      "#yapayzeka",
+      "#githubcopilot",
+      "#yazılımgeliştirme",
+      "#teknoloji"
+    ],
+    "source": "GitHub Changelog",
+    "source_url": "https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+    "video_file": "reel.mp4",
+    "cover_file": "cover.jpg",
+    "duration": 26.7,
+    "timeline": [
+      {
+        "type": "title",
+        "start": 0.0,
+        "dur": 2.651
+      },
+      {
+        "type": "headline",
+        "start": 2.651,
+        "dur": 6.28
+      },
+      {
+        "type": "list",
+        "start": 8.931,
+        "dur": 7.389
+      },
+      {
+        "type": "orb",
+        "start": 16.32,
+        "dur": 6.913
+      },
+      {
+        "type": "outro",
+        "start": 23.233,
+        "dur": 3.5
+      }
+    ]
+  },
+  "history_note": "GitHub'ın 11 Aralık 2026'da Copilot'ta genel kullanıma açtığı GPT-6.3 Astra modelini news reeli olarak anlattım (araç seçimini ekibe ve sisteme göre yapma mesajı); foto post yok.",
+  "publish": true,
+  "published": {}
+}

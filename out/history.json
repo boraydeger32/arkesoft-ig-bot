@@ -246,5 +246,13 @@
     "reel_kind": "none",
     "reel_hook": "",
     "note": "GitHub'ın 25 Kasım 2026'da duyurduğu, Copilot code review faturalamasının tercih yapılmamışsa 30 Aralık 2026'dan itibaren organizasyona varsayılan olarak geçmesi haberini foto post olarak paylaştım (araç harcamasını kontrol etme mesajı); reel yok."
+  },
+  {
+    "date": "2026-12-17",
+    "post_headline": "",
+    "post_source": "",
+    "reel_kind": "news",
+    "reel_hook": "Kod yazan yapay zekâ / artık _her yerde._",
+    "note": "GitHub'ın 11 Aralık 2026'da Copilot'ta genel kullanıma açtığı GPT-6.3 Astra modelini news reeli olarak anlattım (araç seçimini ekibe ve sisteme göre yapma mesajı); foto post yok."
   }
 ]
