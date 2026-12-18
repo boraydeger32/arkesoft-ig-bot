@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-18",
+  "post": {
+    "enabled": true,
+    "headline": "Code review'da *Adaptive* dönem başlıyor",
+    "subline": "GitHub, Copilot code review'un Adaptive ve Max seviyelerini genel kullanıma açtı.",
+    "slides": [
+      {
+        "title": "Code review'da *Adaptive* dönem başlıyor",
+        "body": "Copilot artık her pull request için inceleme seviyesini kendisi seçebiliyor: Lite, Balanced ya da Max."
+      },
+      {
+        "title": "Ne oldu?",
+        "body": "GitHub, 15 Aralık 2026'da beş Copilot code review özelliğini genel kullanıma açtı: Adaptive, Max, gizli anahtar taraması, bağımlılık açıkları ve lisans uyumu."
+      },
+      {
+        "title": "Neden önemli?",
+        "body": "GitHub'ın tahminine göre ortalama inceleme maliyeti Lite için 0,25 dolar, Balanced için 1,50 dolar, Max için 10 dolar. 14 Ocak 2027'de varsayılan seviye Balanced'dan Adaptive'e geçiyor."
+      }
+    ],
+    "caption": "GitHub, 15 Aralık 2026'da Copilot code review'un Adaptive ve Max inceleme seviyelerini, gizli anahtar taramasını, bağımlılık açığı ve lisans uyumu kontrollerini genel kullanıma açtı. Adaptive, her pull request'in karmaşıklığına göre seviyeyi kendisi seçiyor. 14 Ocak 2027'de varsayılan seviye Balanced'dan Adaptive'e geçecek; farklısını isteyen ekip ayarı açıkça yapmalı. Araç seçimi kadar, araç harcamasını bilerek yönetmek de önemli.\nKaynak: Let's Data Science (GitHub changelog haberi)",
+    "hashtags": [
+      "#arkesoft",
+      "#yazılım",
+      "#webtasarım",
+      "#github",
+      "#copilot",
+      "#yazılımgeliştirme",
+      "#kodinceleme",
+      "#yapayzeka"
+    ],
+    "source": "Let's Data Science",
+    "source_url": "https://letsdatascience.com/news/github-makes-copilot-code-review-max-adaptive-and-security-s-ef8b08a8",
+    "files": [
+      "post_1.png",
+      "post_2.png",
+      "post_3.png"
+    ]
+  },
+  "reel": {
+    "enabled": false,
+    "kind": "none",
+    "scenes": [],
+    "caption": "",
+    "hashtags": [
+      "#arkesoft",
+      "#yazılım",
+      "#webtasarım"
+    ],
+    "source": "",
+    "source_url": ""
+  },
+  "history_note": "GitHub'ın 15 Aralık 2026'da genel kullanıma açtığı Copilot code review Adaptive/Max seviyeleri ve varsayılanın 14 Ocak 2027'de Adaptive'e geçmesi haberini foto post olarak paylaştım (inceleme seviyesini bilerek seçme mesajı); reel yok.",
+  "publish": true,
+  "published": {}
+}
