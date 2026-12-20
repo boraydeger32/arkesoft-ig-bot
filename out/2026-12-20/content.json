@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-20",
+  "post": {
+    "enabled": true,
+    "headline": "Copilot'ta bir model *emekli* oldu",
+    "subline": "MAI-Code-1.1-Flash, 18 Aralık 2026'da tüm Copilot deneyimlerinden kaldırıldı.",
+    "slides": [
+      {
+        "title": "Ne oldu?",
+        "body": "GitHub, MAI-Code-1.1-Flash bulut modelini 18 Aralık 2026'da tüm Copilot deneyimlerinde emekliye ayırdı. Önerilen yeni model: MAI Code 2 Flash."
+      },
+      {
+        "title": "Neden önemli?",
+        "body": "Eski modele bağlı iş akışları ve entegrasyonlar varsa güncellenmesi gerekiyordu. Kurumsal yöneticiler, yeni modeli Copilot model politikalarında açmak zorunda kalabilir."
+      },
+      {
+        "title": "Bize ne söylüyor?",
+        "body": "Yapay zekâ araçlarında model değişir, işiniz aksamamalı. Ekibiniz için hangi modelin kullanıldığını bilin ve değişiklik duyurularını takip edin. Eski modeli kaldırmak için ayrıca işlem gerekmiyor."
+      }
+    ],
+    "caption": "GitHub, Copilot'taki MAI-Code-1.1-Flash bulut modelini 18 Aralık 2026'da tüm deneyimlerde emekliye ayırdı. Önerilen yeni model MAI Code 2 Flash. Küçük bir ayrıntı gibi görünse de ekiplerin araç ve iş akışlarını model değişikliklerine hazır tutması gerektiğini hatırlatıyor.\nKaynak: GitHub Changelog",
+    "hashtags": [
+      "#arkesoft",
+      "#yazılım",
+      "#webtasarım",
+      "#github",
+      "#copilot",
+      "#yapayzeka",
+      "#yazılımgeliştirme",
+      "#teknoloji"
+    ],
+    "source": "GitHub Changelog",
+    "source_url": "https://github.blog/changelog/2026-11-17-upcoming-deprecation-of-mai-code-1-1-flash-in-december",
+    "files": [
+      "post_1.png",
+      "post_2.png",
+      "post_3.png"
+    ]
+  },
+  "reel": {
+    "enabled": false,
+    "kind": "none",
+    "scenes": [],
+    "caption": "",
+    "hashtags": [
+      "#arkesoft",
+      "#yazılım",
+      "#webtasarım"
+    ],
+    "source": "",
+    "source_url": ""
+  },
+  "history_note": "GitHub'ın 17 Kasım 2026'da duyurduğu, MAI-Code-1.1-Flash modelinin 18 Aralık 2026'da tüm Copilot deneyimlerinden emekliye ayrılması ve yerine MAI Code 2 Flash önerilmesi haberini foto post olarak paylaştım (araç ve model değişikliklerine hazırlıklı olma mesajı); reel yok.",
+  "publish": true,
+  "published": {}
+}

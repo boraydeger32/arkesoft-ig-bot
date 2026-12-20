@@ -262,5 +262,13 @@
     "reel_kind": "none",
     "reel_hook": "",
     "note": "GitHub'ın 15 Aralık 2026'da genel kullanıma açtığı Copilot code review Adaptive/Max seviyeleri ve varsayılanın 14 Ocak 2027'de Adaptive'e geçmesi haberini foto post olarak paylaştım (inceleme seviyesini bilerek seçme mesajı); reel yok."
+  },
+  {
+    "date": "2026-12-20",
+    "post_headline": "Copilot'ta bir model *emekli* oldu",
+    "post_source": "https://github.blog/changelog/2026-11-17-upcoming-deprecation-of-mai-code-1-1-flash-in-december",
+    "reel_kind": "none",
+    "reel_hook": "",
+    "note": "GitHub'ın 17 Kasım 2026'da duyurduğu, MAI-Code-1.1-Flash modelinin 18 Aralık 2026'da tüm Copilot deneyimlerinden emekliye ayrılması ve yerine MAI Code 2 Flash önerilmesi haberini foto post olarak paylaştım (araç ve model değişikliklerine hazırlıklı olma mesajı); reel yok."
   }
 ]
