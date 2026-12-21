@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-21",
+  "post": {
+    "enabled": true,
+    "headline": "GitHub CLI'da token artık *süreli*",
+    "subline": "Yeni girişlerde kısa ömürlü token varsayılan oldu; sızsa bile ömrü kısa.",
+    "slides": [
+      {
+        "title": "Ne oldu?",
+        "body": "GitHub, 16 Aralık 2026'da GitHub CLI 2.108 ile `gh auth login` için kısa ömürlü OAuth token'ı varsayılan yaptı. CLI token'ı kendisi yeniliyor, oturumunuz açık kalıyor."
+      },
+      {
+        "title": "Neden önemli?",
+        "body": "Süresiz token sızarsa kapı sonsuza kadar açık kalır. Süreli token'da risk penceresi daralır. Mevcut girişler kendiliğinden değişmiyor: gh auth logout, ardından gh auth login önerilmiş."
+      },
+      {
+        "title": "Bize ne söylüyor?",
+        "body": "Token'ı kaydeden betikler yenilemeden faydalanamıyor; bunlar gh auth token ile ihtiyaç anında token almalı. Ekibinizde kalıcı anahtar kullanan otomasyonları gözden geçirmek için iyi bir gün."
+      }
+    ],
+    "caption": "GitHub CLI artık yeni girişlerde kısa ömürlü token veriyor. Küçük bir değişiklik gibi görünüyor ama kalıcı anahtarların riskini azaltıyor. Ekibinizin betiklerinde elle saklanan token var mı, bir bakın.\nKaynak: GitHub Changelog",
+    "hashtags": [
+      "#arkesoft",
+      "#yazılım",
+      "#webtasarım",
+      "#github",
+      "#güvenlik",
+      "#yazılımgeliştirme",
+      "#devops",
+      "#siberguvenlik"
+    ],
+    "source": "GitHub Changelog",
+    "source_url": "https://github.blog/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/",
+    "files": [
+      "post_1.png",
+      "post_2.png",
+      "post_3.png"
+    ]
+  },
+  "reel": {
+    "enabled": false,
+    "kind": "none",
+    "scenes": [],
+    "caption": "",
+    "hashtags": [
+      "#arkesoft",
+      "#yazılım",
+      "#webtasarım"
+    ],
+    "source": "",
+    "source_url": ""
+  },
+  "history_note": "GitHub'ın 16 Aralık 2026'da GitHub CLI 2.108 ile yeni girişlerde kısa ömürlü (süreli) token'ı varsayılan yapması haberini foto post olarak paylaştım (kalıcı anahtar hijyeni mesajı); reel yok.",
+  "publish": true,
+  "published": {}
+}
