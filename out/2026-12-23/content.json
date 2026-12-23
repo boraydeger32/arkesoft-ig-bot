@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-23",
+  "post": {
+    "enabled": true,
+    "headline": "Redis'te ele geçirilen *token* olayı",
+    "subline": "Saldırgan, geliştirme sistemlerine sızdı; Redis incelemesini 22 Aralık'ta güncelledi.",
+    "slides": [
+      {
+        "title": "Ne oldu?",
+        "body": "Redis'e göre saldırgan 14 Aralık'ta ele geçirilmiş GitHub token'larıyla (erişim anahtarı) depolara zararlı iş akışları ekledi. Bazı gizli bilgiler açığa çıktı; 26 giriş seviyesi veritabanına ait yedek verisi de alındı."
+      },
+      {
+        "title": "Son durum",
+        "body": "Redis, yazılımlarının değiştirilmediğini açıkladı. 22 Aralık güncellemesine göre yeni etkilenen müşteri tespit edilmedi. packages.redis.io üzerinden açık kaynak Redis kuranların imza anahtarını yenilemesi gerekiyor."
+      },
+      {
+        "title": "Bize ne söylüyor?",
+        "body": "Tek bir erişim anahtarı, birçok sisteme kapı açabilir. Anahtarların yetkisini dar tutun, düzenli yenileyin ve hesaplarda iki adımlı doğrulamayı açın."
+      }
+    ],
+    "caption": "Redis, geliştirme sistemlerine yönelik saldırıyla ilgili açıklamasını 22 Aralık'ta güncelledi.\nŞirkete göre Redis yazılımlarında değişiklik yapılmadı; ancak açığa çıkan bilgileri kullanma denemeleri sürüyor.\nEkibiniz için iyi bir hatırlatma: Hangi anahtar nereye erişiyor, bir bakın.\nKaynak: Redis",
+    "hashtags": [
+      "#arkesoft",
+      "#yazılım",
+      "#webtasarım",
+      "#siberguvenlik",
+      "#redis",
+      "#veriguvenligi",
+      "#açıkkaynak",
+      "#KOBİ"
+    ],
+    "source": "Redis",
+    "source_url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+    "files": [
+      "post_1.png",
+      "post_2.png",
+      "post_3.png"
+    ]
+  },
+  "reel": {
+    "enabled": false,
+    "kind": "none",
+    "scenes": [],
+    "caption": "",
+    "hashtags": [
+      "#arkesoft",
+      "#yazılım",
+      "#webtasarım"
+    ],
+    "source": "",
+    "source_url": ""
+  },
+  "history_note": "Redis'in geliştirme sistemlerine yönelik saldırıyı (14 Aralık'ta ele geçirilmiş GitHub token'larıyla zararlı iş akışları; 22 Aralık güncellemesi) foto post olarak paylaştım (erişim anahtarı hijyeni mesajı); reel yok.",
+  "publish": true,
+  "published": {}
+}

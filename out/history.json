@@ -278,5 +278,13 @@
     "reel_kind": "none",
     "reel_hook": "",
     "note": "GitHub'ın 16 Aralık 2026'da GitHub CLI 2.108 ile yeni girişlerde kısa ömürlü (süreli) token'ı varsayılan yapması haberini foto post olarak paylaştım (kalıcı anahtar hijyeni mesajı); reel yok."
+  },
+  {
+    "date": "2026-12-23",
+    "post_headline": "Redis'te ele geçirilen *token* olayı",
+    "post_source": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+    "reel_kind": "none",
+    "reel_hook": "",
+    "note": "Redis'in geliştirme sistemlerine yönelik saldırıyı (14 Aralık'ta ele geçirilmiş GitHub token'larıyla zararlı iş akışları; 22 Aralık güncellemesi) foto post olarak paylaştım (erişim anahtarı hijyeni mesajı); reel yok."
   }
 ]
