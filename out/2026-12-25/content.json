@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-25",
+  "post": {
+    "enabled": true,
+    "headline": "iPhone'unuzu bugün *güncelleyin*",
+    "subline": "Apple, saldırıda kullanılmış olabilecek bir açığı iOS 27.3.1 ile kapattı.",
+    "slides": [
+      {
+        "title": "iPhone'unuzu bugün *güncelleyin*",
+        "body": "Apple, saldırıda kullanılmış olabilecek bir açığı iOS 27.3.1 ile kapattı."
+      },
+      {
+        "title": "Ne oldu?",
+        "body": "Açık, cihaz yedeklemeyle ilgili bileşende (MobileBackup). Apple'a ulaşan bir rapora göre, belirli kişileri hedef alan son derece gelişmiş bir saldırıda kullanılmış olabilir. Düzeltme iPhone 11 ve sonrası ile desteklenen iPad'lerde."
+      },
+      {
+        "title": "Ekibiniz için anlamı",
+        "body": "Ayarlar > Genel > Yazılım Güncelleme yolunu izleyin ve otomatik güncellemeyi açın. İşte kullanılan telefonları da kontrol edin."
+      }
+    ],
+    "caption": "Apple, 21 Aralık'ta yayımladığı iOS 27.3.1 ve iPadOS 27.3.1 ile yedekleme bileşenindeki bir güvenlik açığını kapattı. Şirket, açığın belirli kişileri hedef alan bir saldırıda kullanılmış olabileceğine dair bir rapordan haberdar olduğunu belirtiyor. Telefonunuz iş hesaplarına bağlıysa güncellemeyi ertelemeyin; ekibinize de hatırlatın.\nKaynak: Apple Destek",
+    "hashtags": [
+      "#arkesoft",
+      "#yazılım",
+      "#webtasarım",
+      "#siberguvenlik",
+      "#iphone",
+      "#ios",
+      "#mobil",
+      "#kobi"
+    ],
+    "source": "Apple Destek",
+    "source_url": "https://support.apple.com/en-us/150281",
+    "files": [
+      "post_1.png",
+      "post_2.png",
+      "post_3.png"
+    ]
+  },
+  "reel": {
+    "enabled": false,
+    "kind": "none",
+    "scenes": [],
+    "caption": "",
+    "hashtags": [
+      "#arkesoft",
+      "#yazılım",
+      "#webtasarım"
+    ],
+    "source": "",
+    "source_url": ""
+  },
+  "history_note": "Apple'ın 21 Aralık 2026'da yayımladığı iOS 27.3.1 ile kapattığı, hedefli saldırıda kullanılmış olabilecek MobileBackup açığı (CVE-2026-145459) haberini foto post olarak paylaştım (iş telefonlarını güncel tutma mesajı); reel yok.",
+  "publish": true,
+  "published": {}
+}

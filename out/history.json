@@ -286,5 +286,13 @@
     "reel_kind": "none",
     "reel_hook": "",
     "note": "Redis'in geliştirme sistemlerine yönelik saldırıyı (14 Aralık'ta ele geçirilmiş GitHub token'larıyla zararlı iş akışları; 22 Aralık güncellemesi) foto post olarak paylaştım (erişim anahtarı hijyeni mesajı); reel yok."
+  },
+  {
+    "date": "2026-12-25",
+    "post_headline": "iPhone'unuzu bugün *güncelleyin*",
+    "post_source": "https://support.apple.com/en-us/150281",
+    "reel_kind": "none",
+    "reel_hook": "",
+    "note": "Apple'ın 21 Aralık 2026'da yayımladığı iOS 27.3.1 ile kapattığı, hedefli saldırıda kullanılmış olabilecek MobileBackup açığı (CVE-2026-145459) haberini foto post olarak paylaştım (iş telefonlarını güncel tutma mesajı); reel yok."
   }
 ]
