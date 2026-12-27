@@ -294,5 +294,13 @@
     "reel_kind": "none",
     "reel_hook": "",
     "note": "Apple'ın 21 Aralık 2026'da yayımladığı iOS 27.3.1 ile kapattığı, hedefli saldırıda kullanılmış olabilecek MobileBackup açığı (CVE-2026-145459) haberini foto post olarak paylaştım (iş telefonlarını güncel tutma mesajı); reel yok."
+  },
+  {
+    "date": "2026-12-27",
+    "post_headline": "Yapay zekâ ajanına *şifre* vermek yok",
+    "post_source": "https://thenextweb.com/news/bbva-ai-agents-bank-passwords-contract-clause",
+    "reel_kind": "none",
+    "reel_hook": "",
+    "note": "BBVA'nın 24 Şubat 2027'den itibaren banka şifresinin yapay zekâ ajanlarıyla paylaşılmasını sözleşmeyle yasaklaması haberini (The Next Web, 25 Aralık 2026) foto post olarak paylaştım (ajanlara şifre yerine sınırlı, geri alınabilir yetki mesajı); reel yok."
   }
 ]

@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-27",
+  "post": {
+    "enabled": true,
+    "headline": "Yapay zekâ ajanına *şifre* vermek yok",
+    "subline": "İspanyol bankası BBVA, müşterilerin banka şifresini yapay zekâ ajanlarıyla paylaşmasını sözleşmeyle yasaklıyor.",
+    "slides": [
+      {
+        "title": "Yapay zekâ ajanına *şifre* vermek yok",
+        "body": "İspanyol bankası BBVA, müşterilerin banka şifresini yapay zekâ ajanlarıyla paylaşmasını sözleşmeyle yasaklıyor."
+      },
+      {
+        "title": "Ne oldu?",
+        "body": "Yeni madde 24 Şubat 2027'de yürürlüğe giriyor. Banka, yapay zekâ araçlarını tümden yasaklamıyor; sorun şifrenin paylaşılması. Buna rağmen paylaşan müşteri, yapılan işlemlerden sorumlu olacak."
+      },
+      {
+        "title": "Bize ne söylüyor?",
+        "body": "Ajan (sizin adınıza işlem yapan yazılım) kullanıyorsanız ana şifrenizi vermeyin. Sınırlı yetkili, kaydı tutulan ve istediğinizde kapatabileceğiniz bir erişim kurun."
+      }
+    ],
+    "caption": "Yapay zekâ ajanları işleri sizin adınıza yapmaya başladıkça, \"kime hangi yetkiyi verdik?\" sorusu önem kazanıyor. BBVA, banka şifresinin ajanlarla paylaşılmasını 24 Şubat 2027'den itibaren sözleşmeyle yasaklıyor.\n\nEkipler ve KOBİ'ler için de iyi bir kural: Şifre paylaşmak yerine sınırlı ve geri alınabilir yetki tanımlayın.\n\nKaynak: The Next Web",
+    "hashtags": [
+      "#arkesoft",
+      "#yazılım",
+      "#webtasarım",
+      "#yapayzeka",
+      "#sibergüvenlik",
+      "#KOBİ",
+      "#dijitaldönüşüm"
+    ],
+    "source": "The Next Web",
+    "source_url": "https://thenextweb.com/news/bbva-ai-agents-bank-passwords-contract-clause",
+    "files": [
+      "post_1.png",
+      "post_2.png",
+      "post_3.png"
+    ]
+  },
+  "reel": {
+    "enabled": false,
+    "kind": "none",
+    "scenes": [],
+    "caption": "",
+    "hashtags": [
+      "#arkesoft",
+      "#yazılım",
+      "#webtasarım"
+    ],
+    "source": "",
+    "source_url": ""
+  },
+  "history_note": "BBVA'nın 24 Şubat 2027'den itibaren banka şifresinin yapay zekâ ajanlarıyla paylaşılmasını sözleşmeyle yasaklaması haberini (The Next Web, 25 Aralık 2026) foto post olarak paylaştım (ajanlara şifre yerine sınırlı, geri alınabilir yetki mesajı); reel yok.",
+  "publish": true,
+  "published": {}
+}
