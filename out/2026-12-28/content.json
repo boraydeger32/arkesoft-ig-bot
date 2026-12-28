@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-28",
+  "post": {
+    "enabled": true,
+    "headline": "Ajan işlese de *sorumluluk* şirkette",
+    "subline": "Güney Kore, yapay zekâ ajanları kişisel veri işlerken işletmelerin sorumluluğunun sürdüğünü açıkladı.",
+    "slides": [
+      {
+        "title": "Ajan işlese de *sorumluluk* şirkette",
+        "body": "Güney Kore, yapay zekâ ajanları (sizin adınıza işlem yapan yazılımlar) için veri koruma rehberi yayımladı."
+      },
+      {
+        "title": "Rehber ne diyor?",
+        "body": "Ajan yalnızca işin gerektirdiği kadar veriye ve yetkiye erişmeli. İşlem kayıtları tutulmalı. Etkisi büyük veya geri alınması zor adımlardan önce insan onayı alınmalı."
+      },
+      {
+        "title": "Bize ne söylüyor?",
+        "body": "Bir ajanı müşteri verisine bağlamadan önce neyi görebileceğini ve neyi tek başına yapabileceğini belirleyin. Yetkiyi dar tutun, onay adımını baştan tasarlayın."
+      }
+    ],
+    "caption": "Güney Kore'nin Kişisel Bilgileri Koruma Komisyonu, 28 Aralık'ta yapay zekâ ajanları için bir veri koruma rehberi yayımladı. Ana mesaj: veriyi ajan işlese de işletmenin sorumluluğu sürüyor.\nEkipler için pratik karşılığı: dar yetki, işlem kaydı ve kritik adımlarda insan onayı.\nKaynak: Seoul Economic Daily",
+    "hashtags": [
+      "#arkesoft",
+      "#yazılım",
+      "#webtasarım",
+      "#yapayzeka",
+      "#veriGüvenliği",
+      "#otomasyon",
+      "#KOBİ"
+    ],
+    "source": "Seoul Economic Daily",
+    "source_url": "https://en.sedaily.com/business/2026/12/28/korea-puts-liability-for-ai-agent-errors-on-service",
+    "files": [
+      "post_1.png",
+      "post_2.png",
+      "post_3.png"
+    ]
+  },
+  "reel": {
+    "enabled": false,
+    "kind": "none",
+    "scenes": [],
+    "caption": "",
+    "hashtags": [
+      "#arkesoft",
+      "#yazılım",
+      "#webtasarım"
+    ],
+    "source": "",
+    "source_url": ""
+  },
+  "history_note": "Güney Kore Kişisel Bilgileri Koruma Komisyonu'nun 28 Aralık 2026'da yayımladığı yapay zekâ ajanları veri koruma rehberini foto post olarak paylaştım (sorumluluk işletmede; dar yetki, işlem kaydı, insan onayı); reel yok.",
+  "publish": true,
+  "published": {}
+}
