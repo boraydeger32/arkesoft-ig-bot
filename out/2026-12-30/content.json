@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-30",
+  "post": {
+    "enabled": true,
+    "headline": "Google'dan Gemini kodu *çalındı*",
+    "subline": "Google, bir saldırganın test ortamına girip iki Gemini 4 modelinin kodunu kopyaladığını açıkladı.",
+    "slides": [
+      {
+        "title": "Ne oldu?",
+        "body": "Saldırgan 24-25 Aralık'ta ayrı bir bulut test ortamına girdi. Gemini 4 Hydrogen ve Gemini 4 Carbon modellerinin kodunu kopyaladı. Google'a göre bir çalışanın kimlik bilgisiyle ilgili bir açık kullanıldı."
+      },
+      {
+        "title": "Bilinenler ve bilinmeyenler",
+        "body": "Google; müşteri, kullanıcı veya eğitim verisine yetkisiz erişim ya da model üzerinde oynama izi görmediğini söylüyor. Saldırganın erişimi engellendi. Tam olarak hangi kodun alındığı ise açıklanmadı."
+      },
+      {
+        "title": "Ekibiniz için anlamı",
+        "body": "Test ortamı da korunması gereken bir yerdir. Kullanılmayan ortamları kapatın, erişimleri dar tutun. Çalışan hesaplarında iki adımlı doğrulama (şifreye ek ikinci onay) açın."
+      }
+    ],
+    "caption": "Google, saldırganın bir test ortamından iki Gemini 4 modelinin kodunu kopyaladığını açıkladı.\nKüçük ekipler için de hatırlatma net: \"Sadece test\" denilen ortamlar ve çalışan hesapları düzenli olarak gözden geçirilmeli.\nKaynak: The Hacker News",
+    "hashtags": [
+      "#arkesoft",
+      "#yazılım",
+      "#webtasarım",
+      "#siberguvenlik",
+      "#yapayzeka",
+      "#veriguvenligi",
+      "#teknolojigündemi",
+      "#kobi"
+    ],
+    "source": "The Hacker News",
+    "source_url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+    "files": [
+      "post_1.png",
+      "post_2.png",
+      "post_3.png"
+    ]
+  },
+  "reel": {
+    "enabled": false,
+    "kind": "none",
+    "scenes": [],
+    "caption": "",
+    "hashtags": [
+      "#arkesoft",
+      "#yazılım",
+      "#webtasarım"
+    ],
+    "source": "",
+    "source_url": ""
+  },
+  "history_note": "Google'ın 29 Aralık 2026'da açıkladığı, bir test ortamından iki Gemini 4 modelinin kodunun çalınması haberini foto post olarak paylaştım (test ortamı ve çalışan hesabı güvenliği mesajı); reel yok.",
+  "publish": true,
+  "published": {}
+}

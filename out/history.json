@@ -310,5 +310,13 @@
     "reel_kind": "none",
     "reel_hook": "",
     "note": "Güney Kore Kişisel Bilgileri Koruma Komisyonu'nun 28 Aralık 2026'da yayımladığı yapay zekâ ajanları veri koruma rehberini foto post olarak paylaştım (sorumluluk işletmede; dar yetki, işlem kaydı, insan onayı); reel yok."
+  },
+  {
+    "date": "2026-12-30",
+    "post_headline": "Google'dan Gemini kodu *çalındı*",
+    "post_source": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+    "reel_kind": "none",
+    "reel_hook": "",
+    "note": "Google'ın 29 Aralık 2026'da açıkladığı, bir test ortamından iki Gemini 4 modelinin kodunun çalınması haberini foto post olarak paylaştım (test ortamı ve çalışan hesabı güvenliği mesajı); reel yok."
   }
 ]
