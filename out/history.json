@@ -318,5 +318,13 @@
     "reel_kind": "none",
     "reel_hook": "",
     "note": "Google'ın 29 Aralık 2026'da açıkladığı, bir test ortamından iki Gemini 4 modelinin kodunun çalınması haberini foto post olarak paylaştım (test ortamı ve çalışan hesabı güvenliği mesajı); reel yok."
+  },
+  {
+    "date": "2027-01-01",
+    "post_headline": "Açıkta unutulan *anahtar*: 76 bin hesap",
+    "post_source": "https://37signals.com/notice/2026-12-30",
+    "reel_kind": "none",
+    "reel_hook": "",
+    "note": "37signals'ın 30 Aralık 2026'da duyurduğu, herkese açık kodda unutulan iç anahtarla yaklaşık 76.000 hesabın bilgisinin okunması olayını foto post olarak paylaştım (anahtarı kodda tutmama, dar yetki, düzenli yenileme mesajı); reel yok."
   }
 ]

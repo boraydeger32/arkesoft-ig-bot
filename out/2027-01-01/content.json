@@ -1,0 +1,55 @@
+{
+  "date": "2027-01-01",
+  "post": {
+    "enabled": true,
+    "headline": "Açıkta unutulan *anahtar*: 76 bin hesap",
+    "subline": "37signals, yanlışlıkla herkese açık kodda yayımlanan bir iç anahtarın kullanıldığını duyurdu.",
+    "slides": [
+      {
+        "title": "Ne oldu?",
+        "body": "30 Aralık'ta bu anahtarla Basecamp, HEY ve şirketin diğer ürünlerinde yaklaşık 76.000 hesabın bilgisi okundu. Anahtar bir yılı aşkın süredir açıktaydı. Şirket aynı gün anahtarı kapattı."
+      },
+      {
+        "title": "Ne etkilendi?",
+        "body": "Hesap sahibinin adı ve e-postası gibi bilgiler, bazı hesaplarda fatura detayları da görüldü. Şirkete göre parolalar, tam kart numaraları ve müşteri içerikleri erişime açılmadı. Fatura bilgisi taşıyan sahte e-postalara karşı dikkatli olmakta fayda var."
+      },
+      {
+        "title": "Bize ne söylüyor?",
+        "body": "Gizli anahtarlar (sistemlerin birbirine giriş şifresi) kodun içinde durmamalı. Ekipler için üç basit adım: kodu taramak, anahtarı dar yetkiyle vermek, düzenli yenilemek."
+      }
+    ],
+    "caption": "Basecamp ve HEY'in geliştiricisi 37signals, yanlışlıkla herkese açık kodda yayımlanan bir iç anahtarın yaklaşık 76.000 hesabın bilgisini okumak için kullanıldığını duyurdu. Anahtar bir yılı aşkın süredir açıktaydı.\nKüçük ekipler için de ders net: Anahtarlarınızın nerede durduğunu ve neye eriştiğini bilin.\nKaynak: 37signals",
+    "hashtags": [
+      "#arkesoft",
+      "#yazılım",
+      "#webtasarım",
+      "#sibergüvenlik",
+      "#verigüvenliği",
+      "#webyazılım",
+      "#kobi"
+    ],
+    "source": "37signals",
+    "source_url": "https://37signals.com/notice/2026-12-30",
+    "files": [
+      "post_1.png",
+      "post_2.png",
+      "post_3.png"
+    ]
+  },
+  "reel": {
+    "enabled": false,
+    "kind": "none",
+    "scenes": [],
+    "caption": "",
+    "hashtags": [
+      "#arkesoft",
+      "#yazılım",
+      "#webtasarım"
+    ],
+    "source": "",
+    "source_url": ""
+  },
+  "history_note": "37signals'ın 30 Aralık 2026'da duyurduğu, herkese açık kodda unutulan iç anahtarla yaklaşık 76.000 hesabın bilgisinin okunması olayını foto post olarak paylaştım (anahtarı kodda tutmama, dar yetki, düzenli yenileme mesajı); reel yok.",
+  "publish": true,
+  "published": {}
+}
